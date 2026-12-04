@@ -1,0 +1,6 @@
+{
+  "name": "Hệ Mặt Trời 3D — Khám Phá Vũ Trụ",
+  "description": "Trang web giáo dục và trò chơi tương tác 3D khám phá Hệ Mặt Trời chuẩn dữ liệu NASA dành cho học sinh THCS & THPT.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
